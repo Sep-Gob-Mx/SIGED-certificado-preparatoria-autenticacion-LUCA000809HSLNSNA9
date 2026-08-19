@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-LUCA000809HSLNSNA9
+LUCA000809HSLNSNA9
